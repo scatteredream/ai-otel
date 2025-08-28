@@ -1,0 +1,3 @@
+.vscode
+*pycache*
+ai_otel.egg-info
